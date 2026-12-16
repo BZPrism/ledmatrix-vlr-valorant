@@ -1,0 +1,12 @@
+{
+  "id": "vlr-valorant",
+  "name": "Valorant Esports (VLR.gg)",
+  "version": "0.1.0",
+  "author": "YourName",
+  "description": "Live scores, recent results and upcoming Valorant esports matches from VLR.gg, filterable by team and tournament.",
+  "entry_point": "manager.py",
+  "class_name": "VlrValorantPlugin",
+  "compatible_versions": [">=2.0.0"],
+  "display_modes": ["vlr-valorant"],
+  "category": "sports"
+}

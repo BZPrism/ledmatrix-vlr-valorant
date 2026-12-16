@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "enabled": {
+      "type": "boolean",
+      "default": true,
+      "description": "Enable the Valorant plugin"
+    },
+    "display_duration": {
+      "type": "number",
+      "default": 30,
+      "minimum": 5,
+      "description": "Seconds this plugin stays on screen per rotation"
+    },
+    "api_base_url": {
+      "type": "string",
+      "default": "https://vlrggapi.vercel.app",
+      "description": "Base URL of a vlrggapi instance. Self-hosting your own is recommended."
+    },
+    "favorite_teams": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": [],
+      "description": "Team names to follow (case-insensitive, partial match). Example: Sentinels, Paper Rex"
+    },
+    "favorites_only": {
+      "type": "boolean",
+      "default": false,
+      "description": "Only show matches involving a favorite team"
+    },
+    "event_filters": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": [],
+      "description": "Only show matches whose event name contains one of these (e.g. Champions, Masters, Americas). Empty = all events."
+    },
+    "show_live": { "type": "boolean", "default": true },
+    "show_recent": { "type": "boolean", "default": true },
+    "show_upcoming": { "type": "boolean", "default": true },
+    "max_matches_per_type": {
+      "type": "integer",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "seconds_per_match": {
+      "type": "number",
+      "default": 6,
+      "minimum": 2,
+      "description": "How long each match card is shown"
+    },
+    "live_update_interval": {
+      "type": "integer",
+      "default": 60,
+      "minimum": 30,
+      "description": "Seconds between live-score refreshes (keep this polite)"
+    },
+    "schedule_update_interval": {
+      "type": "integer",
+      "default": 600,
+      "minimum": 120,
+      "description": "Seconds between refreshes of results/upcoming lists"
+    },
+    "timezone": {
+      "type": "string",
+      "default": "America/New_York",
+      "description": "IANA timezone for upcoming match times"
+    }
+  },
+  "additionalProperties": true
+}
